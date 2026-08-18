@@ -1,0 +1,2 @@
+# dsh-task-completion-alert
+harness懒人完成任务自动播放音乐提醒你任务结束了插件让你充分的享受美好的刷手机午休
