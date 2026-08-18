@@ -16,11 +16,15 @@ AI 负责长时间思考、写代码和执行任务，你可以暂时离开屏�
 
 ## 界面预览
 
-点击下面的截图可以打开原图：
+截图会直接显示在 README 中，点击图片可以查看仓库内原图。
 
-[![完成提示设置页](https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEZah5qhISwFsw_q2oGn22uNPe94KFNNwACFjMAArakIVT18jYYIiKeSD0E.png)](https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEZah5qhISwFsw_q2oGn22uNPe94KFNNwACFjMAArakIVT18jYYIiKeSD0E.png)
+### 完成提示设置页
 
-[![任务完成弹窗与自定义音频播放器](https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEZaiBqhITIIv8MnMwJUwRp2QGcfaY-6wACGDMAArakIVSF5f8XOTwfiT0E.png)](https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEZaiBqhITIIv8MnMwJUwRp2QGcfaY-6wACGDMAArakIVSF5f8XOTwfiT0E.png)
+[![完成提示设置页](docs/images/completion-alert-settings.png)](docs/images/completion-alert-settings.png)
+
+### 任务完成弹窗与自定义音频播放器
+
+[![任务完成弹窗与自定义音频播放器](docs/images/completion-alert-dialog.png)](docs/images/completion-alert-dialog.png)
 
 ## 功能
 
